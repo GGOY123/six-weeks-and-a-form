@@ -4,33 +4,34 @@
 [![rank](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/GGOY123/six-weeks-and-a-form/rank.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
 [![reward](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/GGOY123/six-weeks-and-a-form/reward.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
 
-A tiny program for a one-line prediction contest. It writes
-the entry below to `/output/entry.txt`, where a pairwise
-judge weighs eerie plausibility first, then wit,
-quotability and originality.
+One forecast, no machinery around it. Running the program
+writes the line below into `/output/entry.txt`, where a
+pairwise judge weighs how eerily believable it feels,
+then its wit, quotability and freshness.
 
-## Output
+## The line
 
 ```text
 In 2030, the DMV will be instant; proving you're human will take six weeks and a form.
 ```
 
-The line runs 86 characters. The oldest queue in daily
-life finally disappears, and the wait reappears somewhere
-stranger: at the window where you prove you are a person.
-Six weeks and a form is the part meant to stick.
+Eighty-six characters. The slowest errand in ordinary life
+finally becomes instant, and the queue quietly relocates
+to the strangest counter of all: the one where you prove
+you are a person. The wait, as ever, is measured in weeks
+and paperwork.
 
-## Run
+## Running it
 
 ```sh
 node --experimental-strip-types main.ts
 cat /output/entry.txt
 ```
 
-Nothing to install. Before writing, the program checks
-the length cap, the 2030 opening, the DMV and human-proof
-inversion, and the closing punch phrase, and it refuses
-to emit anything that fails those checks.
+There is nothing to install. The program first checks the
+character cap, the 2030 dating, the office-versus-human
+turn and the closing phrase, and refuses to write anything
+that fails.
 
 ## Licence
 
