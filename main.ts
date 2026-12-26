@@ -21,7 +21,10 @@
 // future arriving early; the sting is that the wait now sits
 // at the window where a person proves they are a person.
 // Six weeks and a form is the phrase meant to be repeated
-// after the line itself is forgotten.
+// after the line itself is forgotten. Nothing in the line
+// needs a gadget name or a brand: the office, the proof and
+// the paperwork are already in everyone's memory, which is
+// what lets the forecast feel less invented than remembered.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const prediction =
@@ -45,6 +48,9 @@ function checkPrediction(text: string): void {
   }
   if (!text.endsWith("six weeks and a form.")) {
     throw new Error("prediction must end on its repeatable phrase");
+  }
+  if (text.includes("\n")) {
+    throw new Error("prediction must stay on one line");
   }
 }
 
